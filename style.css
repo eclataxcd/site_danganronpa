@@ -56,7 +56,7 @@ p {
     margin-bottom: 50px;
 }
 
-/* Section Intro */ 
+/* ---------- Section Intro ---------- */ 
 
 .section_intro {
     padding: 50px;
@@ -85,7 +85,7 @@ p {
     width: 100%;
 }
 
-/* Section Jeux Et Personnages */ 
+/* ---------- Section Jeux Et Personnages ---------- */ 
 
 .section_jeux, .boite_perso {
     padding: 50px;
@@ -137,7 +137,7 @@ animation: shadow-pop-br 0.5s ease-out forwards;
     border: 2px solid #a22c29;
 }
 
-/* page personnages */
+/* ---------- Page Personnages ---------- */
 
 #spoiler {
     background-color: #ffebee;
@@ -174,6 +174,41 @@ animation: shadow-pop-br 0.5s ease-out forwards;
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+
+/* ---------- Dark Mode ---------- */
+
+.bodyDark {
+    background-color: #781a44;
+}
+
+.linkDark {
+    color: #f2cbd3;
+}
+
+.titlesDark {
+    color: #ffe6eb;
+}
+
+.pDark {
+    color: #ffffff;
+}
+
+.divDark {
+    background-color: #c975a0;
+    box-shadow: rgba(235, 109, 189, 0.4) 5px 5px, rgba(235, 109, 189, 0.3) 10px 10px, rgba(235, 109, 189, 0.2) 15px 15px, rgba(235, 109, 189, 0.1) 20px 20px, rgba(235, 109, 189, 0.05) 25px 25px;
+}
+
+.divDark2 {
+    background-color: #c975a0;
+    box-shadow: rgba(235, 109, 189, 0.4) -5px 5px, rgba(235, 109, 189, 0.3) -10px 10px, rgba(235, 109, 189, 0.2) -15px 15px, rgba(235, 109, 189, 0.1) -20px 20px, rgba(235, 109, 189, 0.05) -25px 25px;
+}
+
+.spoilerDark {
+    background-color: #f4d3e6;
+    border: 2px solid #ff0033;
+    color: #ff0033;
 }
 
 

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
   <head>
     <meta charset="UTF-8" />
@@ -16,89 +16,98 @@
   </head>
 
   <body class="bitter-normal">
-    
-
-    <div class="section_intro">
-      <img src="images/logo_danganronpa.webp" alt="Logo Danganronpa" />
-      <div class="section_intro_text">
-        <h1>La licence Danganronpa</h1>
-        <div class="section_intro_text_description">
-          <p>
-            Danganronpa est une série de jeux vidéo de type Visual Novel se
-            concentrant principalement sur la résolution de meurtres dans une 
-            tuerie d'étudiants avec une
-            enquête et un tribunal. La série comporte également plusieurs animes et
-            mangas.
-          </p>
-          <div>
+    <header>
+      <button type="button" id="theme-toggle" onclick="applyDarkMode()" class="btnDarkMode">
+        Dark Mode
+      </button>
+      <div class="section_intro">
+        <img src="images/logo_danganronpa.webp" alt="Logo Danganronpa" />
+        <div class="section_intro_text">
+          <h1>La licence Danganronpa</h1>
+          <div class="section_intro_text_description">
             <p>
-              Trois jeux font la lignée principale de la série Danganronpa.
-              Cependant quelques informations de lore se retrouvent également
-              dans un des jeux qui n'est pas un Visual Novel mais un shooter et dans les animes.
+              Danganronpa est une série de jeux vidéo de type Visual Novel se
+              concentrant principalement sur la résolution de meurtres dans une
+              tuerie d'étudiants avec une enquête et un tribunal. La série
+              comporte également plusieurs animes et mangas.
             </p>
+            <div>
+              <p>
+                Trois jeux font la lignée principale de la série Danganronpa.
+                Cependant quelques informations de lore se retrouvent également
+                dans un des jeux qui n'est pas un Visual Novel mais un shooter
+                et dans les animes.
+              </p>
+            </div>
+          </div>
+          <a
+            href="https://danganronpa.fandom.com/fr/wiki/D%C3%A9couvrir_Danganronpa"
+            target="_blank"
+            >Cliquez ici pour plus d'informations</a
+          >
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="section_jeux">
+        <h2 id="titre_section_jeux">Les principaux jeux Danganronpa</h2>
+        <div class="section_jeux_liste">
+          <div class="section_jeux_carte">
+            <h2>Danganronpa: Trigger Happy Havoc</h2>
+            <br />
+            <img
+              src="images/danganronpa1.webp"
+              alt="Danganronpa 1"
+              class="img_jeux"
+            />
+            <a
+              href="https://danganronpa.fandom.com/fr/wiki/Danganronpa:_Trigger_Happy_Havoc"
+              class="btn"
+              target="_blank"
+              >En savoir plus</a
+            >
+          </div>
+          <div class="section_jeux_carte">
+            <h2>Danganronpa 2: Goodbye Despair</h2>
+            <br />
+            <img
+              src="images/danganronpa2.webp"
+              alt="Danganronpa 2"
+              class="img_jeux"
+            />
+            <a
+              href="https://danganronpa.fandom.com/fr/wiki/Danganronpa_2:_Goodbye_Despair"
+              class="btn"
+              target="_blank"
+              >En savoir plus</a
+            >
+          </div>
+          <div class="section_jeux_carte">
+            <h2>Danganronpa V3: Killing Harmony</h2>
+            <br />
+            <img
+              src="images/danganronpa3.webp"
+              alt="Danganronpa V3"
+              class="img_jeux"
+            />
+            <a
+              href="https://danganronpa.fandom.com/fr/wiki/Danganronpa_V3:_Killing_Harmony"
+              class="btn"
+              target="_blank"
+              >En savoir plus</a
+            >
           </div>
         </div>
-        <a
-          href="https://danganronpa.fandom.com/fr/wiki/D%C3%A9couvrir_Danganronpa"
-          target="_blank"
-          >Cliquez ici pour plus d'informations</a
-        >
       </div>
-    </div>
-
-    <div class="section_jeux">
-      <h2 id="titre_section_jeux">Les principaux jeux Danganronpa</h2>
-      <div class="section_jeux_liste">
-        <div class="section_jeux_carte">
-          <h2>Danganronpa: Trigger Happy Havoc</h2>
-          <br>
-          <img
-            src="images/danganronpa1.webp"
-            alt="Danganronpa 1"
-            class="img_jeux"
-          />
-          <a
-            href="https://danganronpa.fandom.com/fr/wiki/Danganronpa:_Trigger_Happy_Havoc"
-            class="btn"
-            target="_blank"
-            >En savoir plus</a
-          >
-        </div>
-        <div class="section_jeux_carte">
-          <h2>Danganronpa 2: Goodbye Despair</h2>
-          <br>
-          <img
-            src="images/danganronpa2.webp"
-            alt="Danganronpa 2"
-            class="img_jeux"
-          />
-          <a
-            href="https://danganronpa.fandom.com/fr/wiki/Danganronpa_2:_Goodbye_Despair"
-            class="btn"
-            target="_blank"
-            >En savoir plus</a
-          >
-        </div>
-        <div class="section_jeux_carte">
-          <h2>Danganronpa V3: Killing Harmony</h2>
-          <br>
-          <img
-            src="images/danganronpa3.webp"
-            alt="Danganronpa V3"
-            class="img_jeux"
-          />
-          <a
-            href="https://danganronpa.fandom.com/fr/wiki/Danganronpa_V3:_Killing_Harmony"
-            class="btn"
-            target="_blank"
-            >En savoir plus</a
-          >
-        </div>
+    </main>
+    <footer>
+      <div class="liens_perso">
+        <a href="personnages.html" class="btn">
+          Voir les personnages notables
+        </a>
       </div>
-    </div>
+    </footer>
 
-    <div class="liens_perso">
-      <a href="personnages.html">Voir les personnages notables</a>
-    </div>
+    <script src="main.js"></script>
   </body>
 </html>
