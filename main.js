@@ -37,17 +37,30 @@ function toggleTheme() {
 }
 
 function applyDarkMode() {
-    if (localStorage.getItem("darkMode")=== "true") {
-        localStorage.setItem("darkMode", "false");
-    } else {
-        localStorage.setItem("darkMode", "true");
-    }
-    toggleTheme();
+  if (localStorage.getItem("darkMode") === "true") {
+    localStorage.setItem("darkMode", "false");
+  } else {
+    localStorage.setItem("darkMode", "true");
+  }
+  toggleTheme();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
-    console.log(localStorage.getItem("darkMode"));
-    if(localStorage.getItem("darkMode") === "true") {
-        toggleTheme();
-    }
+  if (localStorage.getItem("darkMode") === "true") {
+    toggleTheme();
+  }
+  if (window.location.pathname.endsWith("personnages.html")) {
+    openTab("tab1"); // Ouvre l'onglet par défaut au chargement de la page
+  }
 });
+
+function openTab(tabName) {
+  let tab = document.getElementById(tabName);
+  tab.style.display = "block";
+  let otherTabs = document.querySelectorAll(".boite_perso");
+  otherTabs.forEach((otherTab) => {
+    if (otherTab.id !== tabName) {
+      otherTab.style.display = "none";
+    }
+  });
+}

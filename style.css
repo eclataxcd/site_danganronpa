@@ -87,11 +87,19 @@ p {
 
 /* ---------- Section Jeux Et Personnages ---------- */ 
 
-.section_jeux, .boite_perso {
+.section_jeux{
     padding: 50px;
     margin: 0px 100px 50px 100px;
     background-color: #fffbfc;
     box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+}
+
+.boite_perso {
+    padding: 50px;
+    margin: 0px 100px 0px 100px;
+    background-color: #fffbfc;
+    box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+    display: none;
 }
 
 .section_jeux_liste, .liste_perso {
@@ -135,6 +143,34 @@ animation: shadow-pop-br 0.5s ease-out forwards;
 .btn:hover {
     background-color: #fff;
     border: 2px solid #a22c29;
+}
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.tab {
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #e07dc3;
+    color: #fff;
+    border-radius: 5px;
+    border: 2px solid #e07dc3;
+}
+
+.tab:hover {
+    background-color: #fff;
+    color: #e07dc3;
+    border: 2px solid #e07dc3;
+    cursor: pointer;
+}
+
+.tabSelected {
+    background-color: #fff;
+    color: #e07dc3;
+    border: 2px solid #e07dc3;
 }
 
 /* ---------- Page Personnages ---------- */
