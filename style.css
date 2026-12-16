@@ -46,7 +46,6 @@ p {
     padding: 20px;
     text-align: center;
     font-size: 20px;
-    margin-top: 40px;
 }
 
 .liens_perso {
@@ -96,10 +95,11 @@ p {
 
 .boite_perso {
     padding: 50px;
-    margin: 0px 100px 0px 100px;
+    margin: 0px 100px 100px 100px;
     background-color: #fffbfc;
     box-shadow: rgba(240, 46, 170, 0.4) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
     display: none;
+    animation: fade-in 0.5s cubic-bezier(0.390, 0.575, 0.565, 1.000) both;
 }
 
 .section_jeux_liste, .liste_perso {
@@ -149,6 +149,8 @@ animation: shadow-pop-br 0.5s ease-out forwards;
     display: flex;
     justify-content: center;
     gap: 10px;
+    border-bottom: 2px solid #e07dc3;
+    margin : 0 100px;
 }
 
 .tab {
@@ -247,6 +249,24 @@ animation: shadow-pop-br 0.5s ease-out forwards;
     color: #ff0033;
 }
 
+.btnDarkMode {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 5px;
+    border: 2px solid #ffffff;
+    font-size: 15px;
+    margin: 20px;
+    position: fixed;
+}
+
+.btnDarkMode:hover {
+    background-color: #fff;
+    border: 2px solid #000000;
+    color: #000000;
+}
+
 
 @keyframes shadow-pop-br {
   0% {
@@ -256,5 +276,15 @@ animation: shadow-pop-br 0.5s ease-out forwards;
   100% {
     box-shadow: 1px 1px #3e3e3e, 2px 2px #3e3e3e, 3px 3px #3e3e3e, 4px 4px #3e3e3e, 5px 5px #3e3e3e, 6px 6px #3e3e3e, 7px 7px #3e3e3e, 8px 8px #3e3e3e;
     transform: translateX(-8px) translateY(-8px);
+  }
+}
+
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
   }
 }

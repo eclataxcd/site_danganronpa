@@ -39,8 +39,10 @@ function toggleTheme() {
 function applyDarkMode() {
   if (localStorage.getItem("darkMode") === "true") {
     localStorage.setItem("darkMode", "false");
+    document.getElementById("theme-toggle").innerHTML = "Dark Mode"
   } else {
     localStorage.setItem("darkMode", "true");
+    document.getElementById("theme-toggle").innerHTML = "Light Mode"
   }
   toggleTheme();
 }
@@ -48,9 +50,12 @@ function applyDarkMode() {
 document.addEventListener("DOMContentLoaded", () => {
   if (localStorage.getItem("darkMode") === "true") {
     toggleTheme();
+    document.getElementById("theme-toggle").innerHTML = "Light Mode"
   }
+  // Ouvre l'onglet par défaut au chargement de la page
   if (window.location.pathname.endsWith("personnages.html")) {
-    openTab("tab1"); // Ouvre l'onglet par défaut au chargement de la page
+    openTab("tab1"); 
+    let tabs1 = document.getElementById("tabs1");
   }
 });
 
@@ -63,4 +68,22 @@ function openTab(tabName) {
       otherTab.style.display = "none";
     }
   });
+
+  switch (tabName) {
+    case "tab1":
+      document.getElementById("tabs1").classList.add("tabSelected");
+      document.getElementById("tabs2").classList.remove("tabSelected");
+      document.getElementById("tabs3").classList.remove("tabSelected");
+      break;
+    case "tab2":
+      document.getElementById("tabs1").classList.remove("tabSelected");
+      document.getElementById("tabs2").classList.add("tabSelected");
+      document.getElementById("tabs3").classList.remove("tabSelected");
+      break;
+    case "tab3":
+      document.getElementById("tabs1").classList.remove("tabSelected");
+      document.getElementById("tabs2").classList.remove("tabSelected");
+      document.getElementById("tabs3").classList.add("tabSelected");
+      break;
+  }
 }
